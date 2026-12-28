@@ -44,4 +44,4 @@ const output = { posts: parsed.map((p) => p.url) };
 
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "POSTS.json"), JSON.stringify(output, null, 2) + "\n");
-console.log(`Wrote ${output.posts.length} post URLs for @${account} in chronological order`);
+console.log(`Wrote ${output.posts.length} post URLs for @${account} in chronological order (round 2026-12-28)`);
